@@ -8,6 +8,8 @@ Folder [dataset/](dataset/) berisi 12 PDF produk dari AIA, BCA Life, Manulife, M
 
 Saat backend mulai, `SEED_DIR` menentukan folder yang dimuat ke Firestore. Gunakan proyek Firebase baru khusus Sera Kampus agar basis pengetahuan dimulai dari dataset repo ini. Untuk memperbarui dokumen yang sudah terdaftar, kelola sumbernya di `/admin` melalui akun admin.
 
+Lihat [dokumentasi sumber dataset, metodologi, dan audit bias](docs/dataset-dan-metodologi.md) untuk tautan resmi setiap PDF dan rancangan evaluasi proyek kuliah.
+
 ## Menjalankan secara lokal
 
 Siapkan Python 3.11+, Node.js 20.9+, akun OpenRouter, dan proyek Firebase dengan Google Sign-in serta Firestore. Daftarkan `localhost` sebagai domain resmi Firebase Authentication untuk pengembangan lokal.
